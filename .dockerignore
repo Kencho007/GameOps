@@ -1,0 +1,7 @@
+*
+!gameops/
+!gameops/*.py
+!pyproject.toml
+!README.md
+!LICENSE
+gameops/__pycache__/
