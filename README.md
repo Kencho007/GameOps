@@ -1,6 +1,10 @@
 # GameOps
 
-Self-hosted incident management for one Discord community. Python 3.11+, discord.py, SQLite and an optional aiohttp API. MIT licensed.
+GameOps is a self-hosted Discord bot for gaming communities. It checks your servers every 30 seconds and keeps one status message up to date, so players can see what’s down before opening a ticket.
+
+When several players report the same login problem, GameOps groups their reports by service and category. Staff can claim the incident, raise its priority and post updates from Discord. Players see the status while report details stay private.
+
+Runs on Python 3.11+ and SQLite. No paid services required.
 
 **1.0.0rc1** · Release candidate. Test in a private guild before rollout.
 
